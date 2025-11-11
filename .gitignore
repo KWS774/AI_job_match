@@ -1,0 +1,7 @@
+.env.frontend
+.env.backend
+/frontend/myapp/node_modules
+/frontend/myapp/src/components/firebaseConfig.jsx
+uranai-cc861-firebase-adminsdk-e13zr-8363319af6.json
+job-match-447906-a684c90d4bad.json
+application_default_credentials.json

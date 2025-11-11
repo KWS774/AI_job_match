@@ -1,0 +1,203 @@
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* アプリ全体のスタイル */
+.App {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* 全画面を占有 */
+  width: 100%;
+  background-color: #0085fa;
+  text-align: center;
+}
+
+/* ヘッダーのスタイル */
+.App-header {
+  position: fixed; /* 画面に固定 */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background-color: #282c34;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  z-index: 1; /* ヘッダーが他のコンテンツより上に表示される */
+}
+
+/* メインコンテナのスタイル */
+.main-container {
+  display: flex;
+  height: calc(100vh - 50px); /* ヘッダーの高さを除いた残りの高さを占有 */
+  margin-top: 50px; /* ヘッダーの高さ分だけ下に配置 */
+}
+
+/* 左パネルのスタイル */
+.left-panel {
+  width: 60%; /* 画面全体の70%を占有 */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* 左パネル自体のスクロールを無効化 */
+}
+
+
+/* 占い結果ボックスのスタイル */
+.response-area {
+  background-color: #6e6e6e;
+  flex: 1; /* 残りのスペースを占有 */
+  padding: 20px;
+  font-size: 18px;
+  color: white;
+  overflow-y: auto; /* 垂直方向にスクロール可能 */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* 入力コンテナのスタイル */
+.large-textbox-container {
+  width: 100%;
+  background-color: #f5f5f5;
+  padding-top: 10px;
+  padding-left: 0%;
+  padding-right: 0%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  justify-content: center; /* 親コンテナの中で中央揃えにする */
+}
+
+/* 質問内容入力欄のスタイル */
+.large-textbox {
+  width: 90%;
+  margin-left:3.5%;
+  min-height: 50px;
+  max-height: 50vh;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  resize: vertical;
+  align-self: flex-start; /* 左端に揃える */
+
+}
+/* 名前入力欄のスタイル */
+.small-textbox {
+  width: 90%;
+  margin-left:3.5%;
+  font-size: 14px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  align-self: flex-start; /* 左端に揃える */
+}
+
+
+/* 質問するボタンのスタイル */
+.bottom-button {
+  margin: 5px;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  align-self: center; /* 中央揃えにする */
+}
+
+
+.bottom-button:hover {
+  background-color: #45a049;
+}
+
+/* ユーザーメッセージのスタイル */
+.user-message {
+  background-color: #dcf8c6;
+  color: #000;
+  align-self: flex-end;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 70%;
+  margin: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ボットメッセージのスタイル */
+.bot-message {
+  background-color: #ffffff;
+  color: #000;
+  align-self: flex-start;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  max-width: 70%;
+  margin: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* 右パネルのスタイル */
+.right-panel {
+  width: 40%; /* 画面全体の30%を占有 */
+  background-color: #f0f0f0;
+  overflow-y: auto; /* 垂直方向にスクロール可能 */
+  padding: 20px; /* 内側の余白 */
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1); /* 左側に影を追加 */
+}
+
+/* テーブルのスタイル */
+.right-panel table {
+  width: 100%; /* テーブルの幅をパネル全体に広げる */
+  border-collapse: collapse; /* 境界線の重なりを防ぐ */
+  margin-bottom: 20px; /* テーブルの間隔 */
+  background-color: #fff; /* 背景色を白に設定 */
+}
+
+/* テーブルのセルのスタイル */
+.right-panel th, .right-panel td {
+  padding: 10px; /* セルの内側の余白 */
+  border: 1px solid #ccc; /* セルの境界線 */
+  text-align: left; /* テキストを左揃え */
+}
+
+/* テーブルのヘッダーのスタイル */
+.right-panel th {
+  background-color: #407aad; /* ヘッダーの背景色 */
+  color: white; /* ヘッダーのテキスト色 */
+}
+
+/* 行名のついている一列目の横幅を統一 */
+.right-panel th:first-child, .right-panel td:first-child {
+  width: 150px; /* 任意の横幅に設定 */
+}
+
+/* Reviewボタンのスタイル */
+.review-button {
+  margin-top: 5px;
+  padding: 0;
+  width: 14px;  /* 幅を設定 */
+  height: 14px; /* 幅と同じ高さを設定して正方形にする */
+  background-color: #007bff;
+  border: none;
+  color: #333;
+  font-size: 12px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.review-button:hover {
+  background-color: #0056b3;
+}

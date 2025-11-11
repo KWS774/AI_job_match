@@ -1,0 +1,28 @@
+/*src/App.css*/
+
+/* ナビゲーションバーのスタイル */
+.navigation {
+  position: fixed; /* 画面の位置に固定 */
+  top: 0; /* 上部に配置 */
+  left: 0; /* 左端に配置 */
+  width: 100%; /* 横幅を画面全体に広げる */
+  background-color: #333; /* ナビゲーションの背景色 */
+  color: white; /* テキスト色 */
+  z-index: 1000; /* 他の要素の上に表示 */
+  display: flex; /* 横並びに配置 */
+  justify-content: space-between; /* 項目間にスペースを確保 */
+  padding: 10px 20px; /* 内側余白を追加 */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* 下に影を追加 */
+}
+
+/* ナビゲーション内のリンク */
+.navigation a {
+  color: white; /* リンクの色 */
+  text-decoration: none; /* 下線を消す */
+  margin: 0 15px; /* 項目間の余白 */
+  font-size: 16px; /* フォントサイズ */
+}
+
+.navigation a:hover {
+  text-decoration: underline; /* ホバー時に下線を表示 */
+}

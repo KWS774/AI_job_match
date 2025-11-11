@@ -1,0 +1,20 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+uvicorn = {extras = ["standard"], version = "*"}
+fastapi = {extras = ["all"], version = "*"}
+pydantic = "*"
+openai = "*"
+python-dotenv = "*"
+firebase-admin = "*"
+google-cloud-aiplatform = "*"
+google-cloud-discoveryengine = "*"
+google-cloud-core = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"

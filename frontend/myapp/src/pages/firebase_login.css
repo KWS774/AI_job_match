@@ -1,0 +1,105 @@
+/* 全体のコンテナスタイル */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f5f5f5;
+  padding: 20px;
+  position: relative;
+}
+
+/* 中央に固定するためのラッパー */
+.login-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 400px;
+  background-color: transparent;
+  border: none;
+  padding: 20px;
+}
+
+/* タイトルのスタイル */
+.login-content h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* フォームのスタイル */
+.login-content form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* 入力フィールドのスタイル */
+.login-content input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: transparent;
+  color: #333;
+}
+
+.login-content input:focus {
+  border-color: #4CAF50;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+/* ボタンのスタイル */
+.login-content button[type="submit"] {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px; /* 適切なマージンを追加 */
+}
+
+.login-content button[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+/* エラーメッセージのスタイル */
+.error {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative; /* 相対配置に変更 */
+  height: 14px; /* 高さを自動に設定 */
+}
+
+.signup-button {
+  width: 250px;
+  padding: 12px;
+  background-color: #008CBA;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+
+}
+
+.signup-button:hover {
+  background-color: #007bb5;
+  transform: scale(1.02);
+}
